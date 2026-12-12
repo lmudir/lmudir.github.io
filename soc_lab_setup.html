@@ -88,20 +88,18 @@
 <a href="offsec_proving_grounds.html" class="nav-item">Offsec Proving Grounds</a>
 </div>
 
-
-<section>
-  <h2>SOC Automation Extension: AI-Assisted L1 Triage</h2>
+<section style="background-color: #f4f5f7; border-left: 4px solid #4a5568; padding: 18px 22px; margin-bottom: 28px; border-radius: 6px;">
+  <h2 style="margin-top: 0;">Separate Follow-Up Project: AI-Assisted SOC L1 Triage Homelab</h2>
   <p>
-    Building on this manual SOC lab environment, I implemented a semi-automated L1 triage pipeline using <strong>Wazuh</strong>, a custom <strong>Python</strong> integration, <strong>n8n</strong> (Docker Compose), and the <strong>Google Gemini API</strong> (<code>gemini-3.5-flash-lite</code>).
+    <strong>Note:</strong> The setup below documents my foundational manual SOC L1/L2 homelab. After completing it, I built a <strong>separate follow-up homelab</strong> focused on L1 triage automation using <strong>Wazuh</strong>, a custom <strong>Python</strong> integration, <strong>n8n</strong> (Docker Compose), and the <strong>Google Gemini API</strong> (<code>gemini-3.5-flash-lite</code>).
   </p>
   <p>
-    Incoming alerts are normalized, classified by severity, and analyzed by Gemini to explain the event, evaluate false positives, and recommend investigation or L2 escalation steps (strictly advisory, with no autonomous blocking). Alerts are conditionally routed—sending <strong>HIGH/CRITICAL</strong> events to <strong>Discord</strong>—while logging all processed alerts as persistent JSON files on the host via Docker bind mounts.
+    In that pipeline, incoming alerts are normalized, classified by severity, and analyzed by Gemini to explain the event, evaluate false positives, and suggest investigation or L2 escalation steps (strictly advisory, with no autonomous blocking). Alerts are conditionally routed—sending <strong>HIGH/CRITICAL</strong> events to <strong>Discord</strong>—while logging all processed alerts as persistent JSON files on the host via Docker bind mounts.
   </p>
-  <p>
-    <strong>Full Architecture, Routing Logic &amp; Documentation:</strong> 
-    <a href="https://app.notion.com/p/0-0-0-0/SOC-LAB-AI-Integration-Automation-Workflows-4253f01d2ea68035b8c5e018048e9f5a#4273f01d2ea680538966f79dd02f7187" target="_blank" rel="noopener noreferrer">View the AI-Assisted L1 Triage Lab on Notion &rarr;</a>
+  <p style="margin-bottom: 0;">
+    <strong>Full Architecture &amp; Documentation:</strong> 
+    <a href="https://app.notion.com/p/0-0-0-0/SOC-LAB-AI-Integration-Automation-Workflows-4253f01d2ea68035b8c5e018048e9f5a#4273f01d2ea680538966f79dd02f7187" target="_blank" rel="noopener noreferrer">View the AI-Assisted L1 Triage Homelab on Notion &rarr;</a>
   </p>
-  <hr>
 </section>
 
     
